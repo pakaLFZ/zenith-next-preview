@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 60 1040 780" width="1040" height="780" role="img" aria-label="Laser-cut stent platform, technical drawing">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 1.5 L10 5 L0 8.5 Z" fill="#2f4aa6"/></marker>
+<pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0 V10" stroke="#262b32" stroke-width="1.2" stroke-opacity="0.55"/></pattern>
+<pattern id="braid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 0 L22 22 M22 0 L0 22" stroke="#262b32" stroke-width="1.6"/></pattern>
+<pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#2f4aa6" fill-opacity="0.55"/></pattern>
+</defs>
+<g fill="none" stroke="#262b32" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+
+<path d="M130 450 L1090 450" stroke="#9aa1a9" stroke-width="1.4" stroke-dasharray="26 6 4 6"/>
+<path d="M200 330 L1000 330 M200 570 L1000 570" stroke-width="1.3" stroke-opacity="0.45"/>
+<path d="M230 330 L276 360 L230 390 L276 420 L230 450 L276 480 L230 510 L276 540 L230 570"/><path d="M350 330 L396 360 L350 390 L396 420 L350 450 L396 480 L350 510 L396 540 L350 570"/><path d="M470 330 L516 360 L470 390 L516 420 L470 450 L516 480 L470 510 L516 540 L470 570"/><path d="M590 330 L636 360 L590 390 L636 420 L590 450 L636 480 L590 510 L636 540 L590 570"/><path d="M710 330 L756 360 L710 390 L756 420 L710 450 L756 480 L710 510 L756 540 L710 570"/><path d="M830 330 L876 360 L830 390 L876 420 L830 450 L876 480 L830 510 L876 540 L830 570"/><path d="M950 330 L996 360 L950 390 L996 420 L950 450 L996 480 L950 510 L996 540 L950 570"/>
+<path d="M276 390 L350 390 M276 510 L350 510"/><path d="M396 390 L470 390 M396 510 L470 510"/><path d="M516 390 L590 390 M516 510 L590 510"/><path d="M636 390 L710 390 M636 510 L710 510"/><path d="M756 390 L830 390 M756 510 L830 510"/><path d="M876 390 L950 390 M876 510 L950 510"/>
+<path d="M1004 330 L1070 330 M1004 570 L1070 570" stroke="#2f4aa6" stroke-width="1.2"/><path d="M1060 330 L1060 570" stroke="#2f4aa6" stroke-width="1.6" marker-start="url(#a)" marker-end="url(#a)"/><text x="1078" y="457" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="600" fill="#2f4aa6" stroke="none" text-anchor="start">OD</text>
+<circle cx="276" cy="360" r="4" fill="#2f4aa6" stroke="none"/><path d="M276 360 L320 240 L390 240" stroke="#2f4aa6" stroke-width="1.4"/><text x="400" y="247" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="600" fill="#2f4aa6" stroke="none" text-anchor="start">LASER-CUT STRUT</text>
+<circle cx="400" cy="510" r="4" fill="#2f4aa6" stroke="none"/><path d="M400 510 L440 660 L510 660" stroke="#2f4aa6" stroke-width="1.4"/><text x="520" y="667" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="600" fill="#2f4aa6" stroke="none" text-anchor="start">BRIDGE</text>
+
+</g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="80 51 1062 797" width="1062" height="797" role="img" aria-label="PTFE etched liner, technical drawing">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 1.5 L10 5 L0 8.5 Z" fill="#2f4aa6"/></marker>
+<pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0 V10" stroke="#262b32" stroke-width="1.2" stroke-opacity="0.55"/></pattern>
+<pattern id="braid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 0 L22 22 M22 0 L0 22" stroke="#262b32" stroke-width="1.6"/></pattern>
+<pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#2f4aa6" fill-opacity="0.55"/></pattern>
+</defs>
+<g fill="none" stroke="#262b32" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+
+<path d="M110 450 L1020 450" stroke="#9aa1a9" stroke-width="1.4" stroke-dasharray="26 6 4 6"/>
+<path d="M170 390 L900 390 M170 510 L900 510"/>
+<ellipse cx="170" cy="450" rx="22" ry="60"/>
+<ellipse cx="170" cy="450" rx="17" ry="50" stroke-width="1.6"/>
+<path d="M900 390 C885 420 915 480 900 510" />
+<path d="M170 400 L900 400 M170 500 L900 500" stroke="#262b32" stroke-width="1.5" stroke-dasharray="9 7" stroke-opacity="0.7"/>
+<path d="M520 390 L900 390 L900 400 L520 400 Z M520 500 L900 500 L900 510 L520 510 Z" fill="url(#hatch)" stroke="none"/>
+<g stroke="#262b32" stroke-width="1.2" stroke-opacity="0.6"><path d="M260 384 l6 -6"/><path d="M272 384 l6 -6"/><path d="M284 384 l6 -6"/><path d="M296 384 l6 -6"/><path d="M308 384 l6 -6"/><path d="M320 384 l6 -6"/><path d="M332 384 l6 -6"/><path d="M344 384 l6 -6"/><path d="M356 384 l6 -6"/><path d="M368 384 l6 -6"/><path d="M380 384 l6 -6"/><path d="M392 384 l6 -6"/><path d="M404 384 l6 -6"/><path d="M416 384 l6 -6"/><path d="M428 384 l6 -6"/><path d="M440 384 l6 -6"/><path d="M452 384 l6 -6"/><path d="M464 384 l6 -6"/><path d="M476 384 l6 -6"/><path d="M488 384 l6 -6"/><path d="M500 384 l6 -6"/><path d="M512 384 l6 -6"/></g>
+<path d="M906 400 L970 400 M906 500 L970 500" stroke="#2f4aa6" stroke-width="1.2"/><path d="M960 400 L960 500" stroke="#2f4aa6" stroke-width="1.6" marker-start="url(#a)" marker-end="url(#a)"/><text x="978" y="457" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="600" fill="#2f4aa6" stroke="none" text-anchor="start">ID 0.2–12 mm</text>
+<circle cx="720" cy="505" r="4" fill="#2f4aa6" stroke="none"/><path d="M720 505 L780 640 L850 640" stroke="#2f4aa6" stroke-width="1.4"/><text x="860" y="647" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="600" fill="#2f4aa6" stroke="none" text-anchor="start">WALL 0.005 mm MIN.</text>
+<circle cx="360" cy="382" r="4" fill="#2f4aa6" stroke="none"/><path d="M360 382 L420 260 L490 260" stroke="#2f4aa6" stroke-width="1.4"/><text x="500" y="267" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="600" fill="#2f4aa6" stroke="none" text-anchor="start">ETCHED SURFACE</text>
+
+</g>
+</svg>

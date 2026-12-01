@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="70 88 1070 803" width="1070" height="803" role="img" aria-label="Profile-ground mandrel, technical drawing">
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 1.5 L10 5 L0 8.5 Z" fill="#2f4aa6"/></marker>
+<pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0 V10" stroke="#262b32" stroke-width="1.2" stroke-opacity="0.55"/></pattern>
+<pattern id="braid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M0 0 L22 22 M22 0 L0 22" stroke="#262b32" stroke-width="1.6"/></pattern>
+<pattern id="dots" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#2f4aa6" fill-opacity="0.55"/></pattern>
+</defs>
+<g fill="none" stroke="#262b32" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+
+<path d="M100 450 L1110 450" stroke="#9aa1a9" stroke-width="1.4" stroke-dasharray="26 6 4 6"/>
+<path d="M150 378 L400 378 L460 402 L650 402 L700 420 L880 420 L910 434 L1050 434"/><path d="M150 522 L400 522 L460 498 L650 498 L700 480 L880 480 L910 466 L1050 466"/>
+<path d="M150 378 L150 522 M1050 434 L1050 466"/>
+<path d="M400 378 L400 522 M460 402 L460 498 M650 402 L650 498 M700 420 L700 480 M880 420 L880 480 M910 434 L910 466" stroke-width="1.2" stroke-opacity="0.6"/>
+<path d="M270 378 L270 522" stroke="#2f4aa6" stroke-width="1.6" marker-start="url(#a)" marker-end="url(#a)"/><text x="288" y="457" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="600" fill="#2f4aa6" stroke="none" text-anchor="start">Ø 0.15–8 mm</text>
+<path d="M980 434 L980 466" stroke="#2f4aa6" stroke-width="1.6" marker-start="url(#a)" marker-end="url(#a)"/>
+<path d="M150 530 L150 690" stroke="#2f4aa6" stroke-width="1.2"/><path d="M1050 476 L1050 690" stroke="#2f4aa6" stroke-width="1.2"/><path d="M150 680 L1050 680" stroke="#2f4aa6" stroke-width="1.6" marker-start="url(#a)" marker-end="url(#a)"/><text x="600" y="666" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="600" fill="#2f4aa6" stroke="none" text-anchor="middle">PROFILE LENGTH</text>
+<circle cx="780" cy="420" r="4" fill="#2f4aa6" stroke="none"/><path d="M780 420 L820 300 L890 300" stroke="#2f4aa6" stroke-width="1.4"/><text x="900" y="307" font-family="Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="600" fill="#2f4aa6" stroke="none" text-anchor="start">TOL. ±0.005 mm</text>
+
+</g>
+</svg>
